@@ -1,0 +1,300 @@
+body{
+
+    width: 1920px;
+}
+
+header{
+    height: 800px;
+}
+
+.container-header{
+background-image: url(img/bgc\ \(1\).jpg);
+height: 800px;
+}
+
+.nav-up{
+    display: flex;
+    padding: 30px;
+    justify-content: 
+    space-around;
+    border-bottom: 2px solid white;
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    justify-content: 
+    space-around;
+
+}
+
+.nav-item{
+    margin-right: 47px;
+    color: white;
+    font-size: 16px;
+}
+.nav-list a{
+    text-decoration: none;
+
+}
+.search{
+    margin: right 70px; ;
+}
+
+.nav-down{
+    height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-navblock{
+    margin-right: 150px;
+    margin-top: -225px;
+}
+.right-navblock{
+margin-top: 200px;
+}
+
+.block-item{
+    height:150px ;
+    width: 250px;
+    margin: 15px;
+}
+.block-wrapper{
+    display: flex;
+
+}
+
+.blue{
+    background-color: #2378FC;
+    color: white;
+    font-size: 21px;
+     padding: 30px 88px 30px 40px ;
+}
+.green{
+    background-color: #30BCC9;
+    color: white;
+    font-size: 21px;
+    padding: 30px 40px 30px 40px ;
+}
+.yellow{
+    background-color: #FFC41E;
+    color: white;
+    font-size: 21px;
+    padding: 30px 61px 30px 40px ;
+    height: 175px;
+    width: 255px;
+}
+.red{
+    background-color: #F6404F;
+    color: white;
+    font-size: 21px;
+    padding: 30px 40px 30px 40px ;
+    height: 175px;
+    width: 255px;
+}
+
+.tittle{
+    color: white;
+    font-size: 48px;
+}
+.subtittle{
+    
+     color: white;
+    font-size: 18px;
+    
+
+}
+.about{
+     
+     color: white;
+    font-size: 18px;
+}
+
+main{
+    height: 426px;
+    width: 1920px;
+    background-color: #2378FC;
+}
+
+.spisok{
+    color: white;
+     font-size: 16px;
+     
+}
+.container-spisok{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    padding: 75px 403px 75px 403px;
+}
+
+.meropr{
+    
+    height: 984px;
+    width: 1920px;
+    background-color: #30BCC9;
+    padding: 75px;
+    
+}
+
+.verh{
+    display: flex;
+    justify-content: space-around;
+    font-size: 21px;
+}
+.zagolovok{
+    font-size: 30px;
+    color: #2E373B;
+}
+.meropr-up{
+    display: flex;
+}
+.elka{
+padding: 55px 30px 40px 405px;
+}
+
+.junwex{
+    padding: 55px 30px 40px 30px;
+}
+.nevskiy{
+    padding: 55px 90px 40px 45px;
+
+}
+
+.date{
+    color: #2E373B;
+    font-size: 14px;
+}
+.name{
+    color: #F6404F;
+    font-size: 21px;
+}
+.opis{
+    color: #2E373B;
+    font-size: 16px;
+}
+
+.meropr-down{
+    display: flex;
+}
+.ponae{
+    padding: 0px 30px 79px 405px;
+}
+    
+    
+.vet{   
+    padding: 0px 30px 405px;
+}
+.camp{
+    padding: 0px 30px 79px 45px
+}
+
+.container-new{
+    height: 649px;;
+    width: 1920px;
+    background-color: #FAF3E3;
+    display: flex;
+}
+.novo{
+    color: #2E373B;
+    font-size: 30px;
+}
+.novo2{
+    color: #2E373B;
+    font-size: 21px;
+}
+
+.f1{
+    padding: 75px 170px 39px 405px;
+}
+.f2{
+    padding: 39px 170px 35px 405px;
+}
+.novosti-right{
+height: 649px;
+width: 630px;
+
+}
+.nov-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 75px;
+}
+
+
+.n1{
+    display: flex;
+    margin-top: 40px;
+    align-items: center;
+    color: #2E373B;
+    font-size: 21px;
+}
+
+.t1{
+    margin-left: 30px;
+}
+.t2{
+    color: #F6404F;
+    font-size: 16px;
+}
+
+.container-footer{
+    height: 476px;
+    width: 1920px;
+    background-color: rgb(109, 109, 255);
+}
+
+.bl1{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.bl2{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.bl3{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.bl4{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.bl5{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.bl8{
+    color: #E0E0E0;
+    font-size: 14px;
+}
+.naz{
+    color:#FFFFFF ;
+    font-size: 21px;
+} 
+.knopka{
+    background-color: #FAF3E3;
+    height: 45px;
+    padding: 15px 20px 30px 35px;
+
+}
+.vknopke{ 
+    padding: 15px 15px 5px 15px;
+    border: #6b0e0e;
+    background-color: #6b0e0e;
+}
+
+.email{
+    display: flex;
+}
+
+
+
+.container-footer{
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 290px 70px 310px;
+}
